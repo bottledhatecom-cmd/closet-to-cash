@@ -1,0 +1,23 @@
+[package]
+name = "closet-to-cash"
+version = "2.0.0"
+description = "Hanger Hustle vintage resale inventory. Item data stays on the device."
+authors = ["Hanger Hustle"]
+edition = "2021"
+rust-version = "1.92"
+
+[lib]
+name = "closet_to_cash_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.0.5", features = [] }
+
+[dependencies]
+tauri = { version = "2.1.1", features = [] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

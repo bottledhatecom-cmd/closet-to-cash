@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Least privilege for the local-first inventory window. No filesystem, shell, or HTTP plugin.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

@@ -1,0 +1,15 @@
+{
+  "appId": "com.hangerhustle.app",
+  "appName": "Hanger Hustle",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

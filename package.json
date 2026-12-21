@@ -1,0 +1,19 @@
+{
+  "name": "closet-to-cash",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Hanger Hustle vintage resale inventory. All item data stays on your device.",
+  "scripts": {
+    "test": "node --test tests/unit/*.test.js",
+    "test:e2e": "playwright test",
+    "serve": "node scripts/serve.mjs",
+    "build:web": "node scripts/build-web.mjs",
+    "tauri": "tauri",
+    "build:desktop": "npm run build:web && tauri build",
+    "check:native": "cargo check --manifest-path src-tauri/Cargo.toml && cargo test --manifest-path src-tauri/Cargo.toml"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@tauri-apps/cli": "^2.1.0"
+  }
+}

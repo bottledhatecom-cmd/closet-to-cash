@@ -6,4 +6,6 @@ A small, single-page **vintage resale inventory helper**: photograph pieces, rec
 
 It does not post to marketplaces by itself yet; for each site it pre-fills the listing so posting is a few taps.
 
-Install: open the site in Chrome on Android and choose *Install app*, or in Safari on iPhone tap *Share → Add to Home Screen*.
+Install: open the site in Chrome on Android and choose *Install app*, or in Safari on iPhone tap *Share → Add to Home Screen*. The same files also package as a desktop app (Windows, macOS, Linux) and are ready for a phone shell. See [NATIVE_BUILD.md](NATIVE_BUILD.md).
+
+Settings includes text size, high contrast, reduce motion, profit / margin / ROI, and a Tester Lab. Tester feedback never includes the inventory. Item data still stays on the device.
